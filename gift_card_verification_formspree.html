@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gift Card Verification</title>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;background:#f4f6f8;color:#17202a}
+.container{max-width:520px;margin:40px auto;padding:20px}.card{background:white;border-radius:18px;padding:28px;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+h1{text-align:center} p{color:#667085;line-height:1.5} label{display:block;font-weight:600;margin:16px 0 7px}
+select,input,button{width:100%;padding:14px;border:1px solid #d0d5dd;border-radius:10px;font-size:16px}
+button{margin-top:22px;background:#111827;color:white;border:0;font-weight:700}.small{font-size:13px}
+.notice{margin-top:18px;padding:14px;border-radius:10px;background:#fff7ed;color:#9a3412}
+</style>
+</head>
+<body>
+<div class="container"><div class="card">
+<h1>Gift Card Verification</h1>
+<p>Submit your card details for review. Never submit a full redemption code on this form.</p>
+
+<form action="https://formspree.io/f/xdenlgnv" method="POST">
+<label for="card">Gift card</label>
+<select id="card" name="card_type" required>
+<option value="">Select a card</option><option>Apple Gift Card</option><option>Steam Gift Card</option>
+<option>Google Play Gift Card</option><option>Amazon Gift Card</option><option>PlayStation Gift Card</option><option>Xbox Gift Card</option>
+</select>
+
+<label for="amount">Amount</label>
+<input id="amount" name="amount" type="number" min="1" placeholder="Enter amount" required>
+
+<label for="currency">Currency</label>
+<select id="currency" name="currency" required>
+<option>USD</option><option>NGN</option><option>GBP</option><option>EUR</option>
+</select>
+
+<label for="last4">Last 4 characters of the code (optional)</label>
+<input id="last4" name="code_last4" type="text" maxlength="4" autocomplete="off" placeholder="e.g. 7K2P">
+
+<button type="submit">Submit for Verification</button>
+<div class="notice">For your security, this form does not request or send the complete gift-card code.</div>
+</form>
+
+<p class="small">Submissions are sent through Formspree. Make sure your Formspree email address is verified so notifications can reach your Gmail.</p>
+</div></div>
+</body>
+</html>
